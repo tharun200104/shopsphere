@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShopSphere</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ShopSphere</h1>
+    <div id="auth-area"></div>
+  </header>
+
+  <main>
+    <section id="products-section">
+      <h2>Products</h2>
+      <div id="products" class="grid"></div>
+    </section>
+
+    <aside id="side">
+      <section id="login-section">
+        <h2>Login / Register</h2>
+        <input id="email" type="email" placeholder="Email">
+        <input id="password" type="password" placeholder="Password (min 8 chars)">
+        <div class="row">
+          <button id="login-btn">Login</button>
+          <button id="register-btn" class="secondary">Register</button>
+        </div>
+      </section>
+
+      <section id="cart-section" hidden>
+        <h2>Your Cart</h2>
+        <div id="cart"></div>
+        <button id="checkout-btn">Place Order</button>
+        <h2>Your Orders</h2>
+        <div id="orders"></div>
+      </section>
+
+      <p id="message" role="status"></p>
+    </aside>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
