@@ -21,3 +21,21 @@ variable "vpc_cidr" {
   type        = string
   default     = "10.0.0.0/16"
 }
+
+variable "github_owner" {
+  description = "GitHub username or organisation that owns the repository"
+  type        = string
+  default     = "tharun200104"
+}
+
+variable "github_repo" {
+  description = "GitHub repository name"
+  type        = string
+  default     = "shopsphere"
+}
+
+variable "ecr_keep_images" {
+  description = "Number of images to keep in each ECR repository"
+  type        = number
+  default     = 5
+}
