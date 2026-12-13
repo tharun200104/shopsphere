@@ -2,7 +2,7 @@
 
 E-commerce platform used to practise DevOps: Terraform, Docker, GitHub Actions, Kubernetes and monitoring.
 
-Status: Stage 6 - branching practice
+Status: Stage 6 - branching practice and GitHub workflow
 
 ## Run locally
 
