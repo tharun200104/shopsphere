@@ -27,3 +27,13 @@ output "db_security_group_id" {
   description = "Security group ID for the database"
   value       = module.network.db_security_group_id
 }
+
+output "ecr_repository_urls" {
+  description = "ECR repository URLs by name"
+  value       = { for name, repo in aws_ecr_repository.app : name => repo.repository_url }
+}
+
+output "github_actions_role_arn" {
+  description = "IAM role that GitHub Actions assumes to push images"
+  value       = aws_iam_role.github_ecr_push.arn
+}
