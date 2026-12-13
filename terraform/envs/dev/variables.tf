@@ -28,10 +28,22 @@ variable "github_owner" {
   default     = "tharun200104"
 }
 
+variable "github_owner_id" {
+  description = "Numeric GitHub ID of the owner (appears in the OIDC sub claim)"
+  type        = string
+  default     = "144824525"
+}
+
 variable "github_repo" {
   description = "GitHub repository name"
   type        = string
   default     = "shopsphere"
+}
+
+variable "github_repo_id" {
+  description = "Numeric GitHub ID of the repository (appears in the OIDC sub claim)"
+  type        = string
+  default     = "1494110291"
 }
 
 variable "ecr_keep_images" {
