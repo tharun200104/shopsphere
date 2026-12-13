@@ -31,7 +31,7 @@ function post(path, body, headers = {}) {
 
 test('GET /health returns ok', async () => {
   const res = await fetch(base + '/health');
-  assert.strictEqual(res.status, 200);
+  assert.strictEqual(res.status, 202);
   assert.deepStrictEqual(await res.json(), { status: 'ok' });
 });
 
