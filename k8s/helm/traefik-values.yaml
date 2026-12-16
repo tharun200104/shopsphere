@@ -1,0 +1,18 @@
+# Settings for the Traefik Helm chart on the local kind cluster
+
+service:
+  spec:
+    type: NodePort
+
+ports:
+  web:
+    # kind maps host port 8081 to this node port (see kind-config.yaml)
+    nodePort: 30080
+
+providers:
+  kubernetesIngress:
+    enabled: true
+
+ingressClass:
+  enabled: true
+  name: traefik
