@@ -1,0 +1,26 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: shopsphere
+  namespace: shopsphere
+spec:
+  ingressClassName: traefik
+  rules:
+    - http:
+        paths:
+          # More specific path: API calls go straight to the backend
+          - path: /api
+            pathType: Prefix
+            backend:
+              service:
+                name: backend
+                port:
+                  number: 3000
+          # Everything else goes to the storefront
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: frontend
+                port:
+                  number: 80
